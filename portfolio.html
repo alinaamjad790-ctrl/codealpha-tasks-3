@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f6ff;
+    color: #29213d;
+}
+
+header {
+    background: #29213d;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #d7b8ff;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d7b8ff;
+}
+
+.hero {
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero small {
+    color: #9864d8;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #9864d8;
+}
+
+.hero p {
+    color: #716a80;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    background: #9864d8;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    
+    margin-top: 25px;
+}
+
+.hero img {
+    width: 320px;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 160px 160px 20px 20px;
+    border: 8px solid #e8d8ff;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.heading h2 {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.heading p {
+    color: #827b90;
+}
+
+.about {
+    background: #eee7fa;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about img {
+    width: 42%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-text {
+    flex: 1;
+    line-height: 1.8;
+}
+
+.about-text h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 180px;
+    text-align: center;
+    box-shadow: 0 5px 20px #ddd3ec;
+}
+
+.skill h3 {
+    color: #9864d8;
+    margin-bottom: 10px;
+}
+
+.projects {
+    background: #eee7fa;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project {
+    background: white;
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #d9cce9;
+}
+
+.project img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.project-info {
+    padding: 22px;
+}
+
+.project-info h3 {
+    margin-bottom: 12px;
+    color: #9864d8;
+}
+
+.project-info p {
+    color: #777;
+    line-height: 1.6;
+}
+
+.services-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.service {
+    background: #29213d;
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 270px;
+    text-align: center;
+}
+
+.service h3 {
+    color: #d7b8ff;
+    margin-bottom: 15px;
+}
+
+.service p {
+    line-height: 1.6;
+    color: #ddd;
+}
+
+.contact {
+    background: #29213d;
+    color: white;
+    text-align: center;
+}
+
+.contact p {
+    margin: 15px 0;
+    color: #ddd;
+}
+
+.contact form {
+    max-width: 550px;
+    margin: 30px auto 0;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    font-family: Arial;
+}
+
+.contact textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.contact button {
+    background: #b68ae9;
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    border-radius: 25px;
+    
+}
+
+footer {
+    background: #1d172c;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+footer span {
+    color: #d7b8ff;
+}
+
+ {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero, .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero img {
+        width: 260px;
+        height: 300px;
+    }
+
+    .about img {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ALINA AMJAD<span style="color:white">.AA</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+
+
+<div class="hero" id="home">
+    <div class="hero-content">
+        <small>WELCOME TO MY WORLD</small>
+        <h1>I'm Alina, <span>Creative Designer.</span></h1>
+        <p>
+            I create modern websites, beautiful designs
+            and digital experiences. Welcome to my
+            creative portfolio!
+        </p>
+        <a href="#projects" class="btn">View My Work </a>
+    </div>
+
+    <img src="1.jfif">
+</div>
+
+
+
+<section class="about" id="about">
+    <img src="2.jfif">
+
+    <div class="about-text">
+        <h2>About Me</h2>
+        <p>
+            Hey! I'm Alina, a passionate creative designer
+            and beginner web developer. I enjoy learning
+            new technologies and creating beautiful
+            digital projects.
+        </p>
+        <p>
+            My goal is to turn creative ideas into
+            amazing websites and experiences.
+        </p>
+        <a href="#contact" class="btn">Let's Talk</a>
+    </div>
+</section>
+
+
+
+<section id="skills">
+    <div class="heading">
+        <h2>My Skills</h2>
+        <p>Things I love working with</p>
+    </div>
+
+    <div class="skills">
+        <div class="skill">
+            <h3>HTML</h3>
+            <p>Web Structure</p>
+        </div>
+
+        <div class="skill">
+            <h3>CSS</h3>
+            <p>Creative Styling</p>
+        </div>
+
+        <div class="skill">
+            <h3>Design</h3>
+            <p>Visual Creativity</p>
+        </div>
+
+        <div class="skill">
+            <h3>Editing</h3>
+            <p>Creative Editing</p>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="projects" id="projects">
+    <div class="heading">
+        <h2>My Projects</h2>
+        <p>Some of my creative work</p>
+    </div>
+
+    <div class="project-container">
+
+        <div class="project">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" alt="Website project">
+            <div class="project-info">
+                <h3>Website Design</h3>
+                <p>A modern and clean website design with creative layouts.</p>
+            </div>
+        </div>
+
+        <div class="project">
+            <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=600" alt="Graphic design">
+            <div class="project-info">
+                <h3>Graphic Design</h3>
+                <p>Creative graphics with attractive colours and styles.</p>
+            </div>
+        </div>
+
+        <div class="project">
+            <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=600" alt="Creative project">
+            <div class="project-info">
+                <h3>Creative Project</h3>
+                <p>A unique project made with creativity and imagination.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+<section id="services">
+    <div class="heading">
+        <h2>My Services</h2>
+        <p>What I can help you with</p>
+    </div>
+
+    <div class="services-container">
+        <div class="service">
+            <h3>Web Design</h3>
+            <p>Beautiful and modern website layouts.</p>
+        </div>
+
+        <div class="service">
+            <h3>Web Development</h3>
+            <p>Simple and responsive website creation.</p>
+        </div>
+
+        <div class="service">
+            <h3>Creative Design</h3>
+            <p>Unique designs for digital projects.</p>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="contact" id="contact">
+    <div class="heading">
+        <h2>Contact Me</h2>
+        <p>Have a project in mind? Let's connect!</p>
+    </div>
+
+    <form>
+        <input type="text" name="Name" placeholder="Your Name" required>
+        <input type="email" name="Email" placeholder="Your Email" required>
+        <input type="text" name="Subject" placeholder="Subject">
+        <textarea name="Message" placeholder="Write your message..." required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+
+
+<footer>
+    <p style="margin-top:10px;">Designed with Creativity ♡</p>
+</footer>
+
+</body>
+</html>
